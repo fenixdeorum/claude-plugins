@@ -1,0 +1,12 @@
+{
+  "name": "fenixdeorum",
+  "description": "Claude Code plugins by Anna Lulushi",
+  "owner": { "name": "Anna Lulushi", "url": "https://annalulushi.com" },
+  "plugins": [
+    {
+      "name": "medicaid",
+      "source": "./plugins/medicaid",
+      "description": "Explore US Medicaid and CHIP open data: enrollment, renewals, drug prices, spending and quality measures."
+    }
+  ]
+}
