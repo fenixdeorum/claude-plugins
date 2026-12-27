@@ -35,5 +35,3 @@ Remove it to use the plugin: `claude mcp remove --scope user medicaid`.
 claude plugin marketplace update fenixdeorum
 claude plugin update medicaid@fenixdeorum
 ```
-
-More on the [docs page](https://annalulushi.com/projects/medicaid-mcp/).
