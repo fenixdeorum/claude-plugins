@@ -1,6 +1,6 @@
 {
   "name": "medicaid",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Explore US Medicaid and CHIP open data: enrollment, renewals, drug prices, spending and quality measures. Needs uv.",
   "author": { "name": "Anna Lulushi", "url": "https://annalulushi.com" },
   "homepage": "https://pypi.org/project/medicaid-mcp/",
