@@ -2,7 +2,7 @@
   "mcpServers": {
     "medicaid": {
       "command": "uvx",
-      "args": ["medicaid-mcp@0.2.0"]
+      "args": ["medicaid-mcp@0.2.1"]
     }
   }
 }

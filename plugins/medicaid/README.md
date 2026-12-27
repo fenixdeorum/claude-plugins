@@ -13,7 +13,7 @@ You need [uv](https://docs.astral.sh/uv/). Download the server once first, so Cl
 for it. Press Ctrl-C to stop it.
 
 ```bash
-uvx medicaid-mcp@0.2.0
+uvx medicaid-mcp@0.2.1
 ```
 
 Then:
